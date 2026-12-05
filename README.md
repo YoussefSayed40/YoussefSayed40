@@ -1,6 +1,6 @@
 # Hi, I'm Youssef Sayed
 
-Final-year Computer and AI student at Minia National University, and a DEPI Data Science graduate. I clean and explore data, build machine learning models, and turn the results into something people can understand. I'm looking for a data science / ML internship.
+Final-year Computer and AI student at Minia National University, and a DEPI Data Science graduate. I clean and explore data, build machine learning models, and turn the results into something people can understand.
 
 ## Skills
 
